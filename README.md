@@ -1,5 +1,7 @@
 # dsh-subagent-omp
 
+[English](README.md) | [中文](README.zh.md)
+
 DeepSeek Harness plugin: delegate one task at a time to your locally installed
 [OMP (oh-my-pi)](https://github.com/can1357/oh-my-pi) agent. The spawned `omp`
 child runs with **its own `~/.omp` configuration** — its provider, model
@@ -8,6 +10,8 @@ installation already has. This plugin never configures or overrides them.
 
 The plugin icon is adapted from the Oh My Pi project logo
 (`assets/icon.svg`, MIT, © Mario Zechner, Can Bölük, Stencil Labs, Inc.).
+
+Changes are recorded in [CHANGELOG.md](CHANGELOG.md).
 
 ## What it does
 

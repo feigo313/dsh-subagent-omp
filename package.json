@@ -30,8 +30,10 @@
     "vendor/node_modules/@deepseek-ai/cosmokit",
     "vendor/node_modules/@deepseek-ai/dsh-brand",
     "CHANGELOG.md",
+    "CHANGELOG.zh.md",
     "cordis.patch.yml",
     "README.md",
+    "README.zh.md",
     "LICENSE"
   ],
   "keywords": [

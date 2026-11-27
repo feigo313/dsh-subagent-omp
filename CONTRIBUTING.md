@@ -26,6 +26,9 @@ they run anywhere Node 22+ runs — no local `omp` installation required.
   delegating to the locally installed `omp` CLI with its own `~/.omp`
   configuration.
 - Documentation that reflects actual behavior.
+- Bilingual public docs: `README.md` and `README.zh.md` stay 1:1;
+  `CHANGELOG.zh.md` translates new entries only. A change to one side is only
+  complete when the other side lands in the same commit.
 
 ## What does not belong here
 
@@ -40,6 +43,8 @@ they run anywhere Node 22+ runs — no local `omp` installation required.
 
 - One logical change per commit; test suites live in `test/*.test.mjs`.
 - Every behavioral fix ships with a test that fails without it.
-- Update `CHANGELOG.md` under `## [Unreleased]`.
+- Update `CHANGELOG.md` with the English entry under `## [Unreleased]`, and add
+  its Chinese translation to `CHANGELOG.zh.md`; only new entries are translated,
+  earlier releases stay English-only.
 - CI (`.github/workflows/ci.yml`) must pass: syntax, manifest validity,
   offline suites, and pack integrity.
