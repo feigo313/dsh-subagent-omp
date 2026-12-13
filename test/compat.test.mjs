@@ -72,10 +72,10 @@ test("engines.dsh carries the compatibility decision, not an exact pin", () => {
 });
 
 test("the range admits later releases and prereleases of a supported line", () => {
-	// `0.3.0-rc.1` sorts below `0.3.0`, so the host's prerelease-aware matching
+	// `0.4.0-rc.1` sorts below `0.4.0`, so the host's prerelease-aware matching
 	// admits the next line's release candidates while the stable release of that
 	// line still requires an explicit compatibility check here.
-	for (const version of ["0.2.2-rc.1", "0.2.2-rc.2", "0.2.2-rc.3", "0.2.2-rc.9", "0.2.2", "0.2.3", "0.2.9-rc.1", "0.3.0-rc.1"]) {
+	for (const version of ["0.2.2-rc.1", "0.2.2-rc.2", "0.2.2-rc.3", "0.2.2-rc.9", "0.2.2", "0.2.3", "0.2.9-rc.1", "0.3.0-rc.1", "0.3.0", "0.3.1", "0.3.9-rc.1", "0.4.0-rc.1"]) {
 		assert.ok(
 			satisfiesRange(version, manifest.engines.dsh),
 			`DSH ${version} must satisfy engines.dsh (${manifest.engines.dsh}), or the tool row will not mount`,
@@ -84,7 +84,7 @@ test("the range admits later releases and prereleases of a supported line", () =
 });
 
 test("the range refuses the boundary where the seam contract may change", () => {
-	for (const version of ["0.1.9", "0.2.2-rc.0", "0.3.0", "0.4.0"]) {
+	for (const version of ["0.1.9", "0.2.2-rc.0", "0.4.0", "0.5.0"]) {
 		assert.ok(
 			!satisfiesRange(version, manifest.engines.dsh),
 			`DSH ${version} must be refused by engines.dsh (${manifest.engines.dsh})`,

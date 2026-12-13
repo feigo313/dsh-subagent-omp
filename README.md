@@ -132,7 +132,7 @@ The bundle exposes a settings entry (`subagent-omp`) with:
 ## Requirements
 
 - An `omp` executable resolvable from the harness host (PATH or npm package).
-- DeepSeek Harness `>=0.2.2-rc.1 <0.3.0` — declared once through
+- DeepSeek Harness `>=0.2.2-rc.1 <0.4.0` — declared once through
   `engines.dsh`, which is what the host gates plugin activation on, so a DSH
   release-candidate or patch bump inside that range does not require a new
   plugin release (the subagent seam is provided by the host;

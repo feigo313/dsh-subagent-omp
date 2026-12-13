@@ -117,7 +117,7 @@ bundle 暴露一个设置项（`subagent-omp`）：
 ## 环境要求
 
 - 一个能从宿主解析到的 `omp` 可执行文件（PATH 或 npm 包）。
-- DeepSeek Harness `>=0.2.2-rc.1 <0.3.0` —— 只通过 `engines.dsh` 声明
+- DeepSeek Harness `>=0.2.2-rc.1 <0.4.0` —— 只通过 `engines.dsh` 声明
   一次，宿主正是以这个字段作为插件启用的闸门，所以该范围内的一次 DSH
   release-candidate 或补丁版本升级，不需要重新发布插件（subagent 接缝由
   宿主提供；只在运行期用的依赖随本 bundle 的 `vendor/` 树一起发布，因此

@@ -9,8 +9,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-13
+
 ### Changed
 
+- Support the DeepSeek Harness 0.3 line: `engines.dsh` and the four seam
+  dependency/peer ranges widened from `<0.3.0` to `<0.4.0`. The host gates
+  activation on `engines.dsh` alone, so the old ceiling would have silently
+  unmounted `subagent_omp` when 0.3.0 went stable. The 0.3.0-rc.1 seam still
+  exports `registerProvider`, `ResolvedSubagentStartRequest` and
+  `SubagentRun`, so no plugin code change was required; the self-contained
+  `vendor/` helpers were re-checked against it (the only seam diff is
+  `assertUsableCwd` now throwing `SubagentError` with code `INVALID_CWD`).
 - Documentation is now bilingual: README.md is the English main version with
   README.zh.md as its Chinese mirror, and this changelog gains CHANGELOG.zh.md,
   a Chinese page for new entries (earlier releases stay English-only); all four
@@ -85,6 +95,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bilingual display resources (en/zh) and an icon adapted from the
   Oh My Pi project logo.
 
+[0.2.0]: https://github.com/feigo313/dsh-subagent-omp/releases/tag/v0.2.0
 [0.1.0]: https://github.com/feigo313/dsh-subagent-omp/releases/tag/v0.1.0
 [0.1.1]: https://github.com/feigo313/dsh-subagent-omp/releases/tag/v0.1.1
 [0.1.2]: https://github.com/feigo313/dsh-subagent-omp/releases/tag/v0.1.2
